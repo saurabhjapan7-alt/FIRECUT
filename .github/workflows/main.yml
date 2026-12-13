@@ -22,7 +22,7 @@ jobs:
 
       - name: Extract FIRECUT project
         run: |
-          unzip -o firecut-v2.zip -d project
+          unzip -o FIRECUT-V2.zip -d project
           GRADLE_FILE=$(find project -name gradlew -type f | head -n 1)
           if [ -z "$GRADLE_FILE" ]; then
             echo "Gradle wrapper not found in ZIP"
@@ -53,3 +53,4 @@ jobs:
         with:
           name: FIRECUT-APK
           path: project/**/build/outputs/apk/debug/*.apk
+
